@@ -1,4 +1,4 @@
-# 👻 Ghost Protocol
+#  Ghost Protocol
 
 **A blockchain-based multi-party document integrity and approval system.**
 
