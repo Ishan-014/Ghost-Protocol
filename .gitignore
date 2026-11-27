@@ -9,8 +9,8 @@ dist/
 *.key
 *.pem
 
-# Claude Code local settings
-.claude/settings.local.json
+# Local editor tool settings
+.claude/
 
 # OS / editor noise
 .DS_Store
