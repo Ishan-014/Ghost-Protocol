@@ -1,0 +1,20 @@
+# Dependencies and build output (each package also has its own .gitignore)
+node_modules/
+dist/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env*.example
+*.key
+*.pem
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

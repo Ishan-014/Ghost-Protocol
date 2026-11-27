@@ -1,0 +1,25 @@
+{
+  "name": "ghost-protocol-contracts",
+  "version": "1.0.0",
+  "description": "Ghost Protocol smart contracts: multi-party document integrity and approval",
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "gas": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "seed:local": "hardhat run scripts/seed.js --network localhost",
+    "verify:sepolia": "hardhat run scripts/verify-etherscan.js --network sepolia",
+    "demo": "hardhat run scripts/demo.js --network localhost",
+    "balance:sepolia": "hardhat run scripts/balance.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.29.2"
+  }
+}
