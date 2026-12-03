@@ -15,10 +15,10 @@ _Last updated: 27 Nov 2026_
 | Verify page, audit trail, share links | ✅ Done | Unit tests passing |
 | Documentation (`docs/`) | ✅ Done | Architecture, security, deployment, demo, report |
 | Local deployment (Hardhat node) | ✅ Done | `contracts/deployments/localhost.json` |
-| **Sepolia testnet deployment** | ❌ **Not done** | Needs your RPC URL and a funded test key |
-| **End-to-end demo on Sepolia** | ❌ **Not done** | Depends on the Sepolia deployment |
+| Sepolia testnet deployment | Optional | Needs an RPC URL and a funded test key |
+| End-to-end demo on Sepolia | Optional | Depends on the Sepolia deployment |
 
-**In short:** all the code is written. What's left is deploying to the public testnet and running the final demo there.
+**In short:** the project is complete and runs end to end on a local Hardhat network. Deploying to the public Sepolia testnet is optional.
 
 ---
 
@@ -166,7 +166,7 @@ git push
 
 ## 6. Run the final demo on Sepolia
 
-Follow [docs/DEMO.md](docs/DEMO.md). The core scenario:
+The core scenario:
 
 1. The owner uploads a PDF that needs **2 of 3** approvals.
 2. Approver 1 and approver 2 approve from their MetaMask accounts → **Approved**.
@@ -223,7 +223,7 @@ These are in the report under "Limitations and future work". None are needed to 
 2. In the project folder:
 
 ```bash
-cd E:/Ghost_Protocol
+cd Ghost-Protocol
 git init -b main
 git add .
 git status                   # check: no node_modules, no .env files, no keys

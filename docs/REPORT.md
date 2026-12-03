@@ -147,7 +147,7 @@ Ghost Protocol shows that a small, auditable smart contract can provide strong i
 
 ## Appendix A: How to run
 
-See the root [README](../README.md) and [DEMO.md](DEMO.md).
+See the root [README](../README.md) and [NEXT_STEPS.md](../NEXT_STEPS.md).
 
 ## Appendix B: Repository layout
 

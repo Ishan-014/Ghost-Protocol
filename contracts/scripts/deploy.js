@@ -46,8 +46,7 @@ async function main() {
   }
 
   if (network.name !== "localhost" && network.name !== "hardhat") {
-    console.log("
-Next steps:");
+    console.log("\nNext steps:");
     console.log(`  npm run verify:${network.name}        # publish source on Etherscan (optional)`);
     console.log(`  cd ../frontend && npm run dev:${network.name}`);
   }

@@ -25,7 +25,8 @@
 - [x] Part 1: smart contract (43 tests, 100% line coverage)
 - [x] Part 2: dApp frontend + encrypted storage (flows checked in the browser)
 - [x] Part 3: Verify page, audit timeline, Sepolia/Etherscan tooling, terminal demo, docs (12 frontend tests)
-- [ ] Sepolia deployment itself: needs your RPC URL, a funded testnet key and (optionally) Pinata. See docs/DEPLOYMENT.md
+- [x] End-to-end demo on the local Hardhat network
+- [ ] Optional: Sepolia deployment (needs an RPC URL, a funded testnet key and optionally Pinata). See docs/DEPLOYMENT.md
 
 ## Part 1 — Smart contract layer (`contracts/`)
 
@@ -48,7 +49,7 @@
 - Audit timeline built from contract events.
 - Sepolia deployment, end-to-end demo script, README, architecture diagrams, security notes and report material.
 
-**Done when:** the demo scenario runs end to end on Sepolia.
+**Done when:** the demo scenario runs end to end (locally; Sepolia optional).
 
 ## Demo scenario
 

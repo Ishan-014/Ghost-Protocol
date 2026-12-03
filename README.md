@@ -38,9 +38,9 @@ Terminal-only demo: `cd contracts && npm run demo`.
 ```
 contracts/   GhostProtocol.sol, tests, deploy / seed / demo / Etherscan scripts
 frontend/    React dApp: services/ (crypto, storage, contract), pages/, components/
-docs/        ARCHITECTURE.md · SECURITY.md · DEMO.md · DEPLOYMENT.md · REPORT.md
+docs/        ARCHITECTURE.md · SECURITY.md · DEPLOYMENT.md · REPORT.md
 PLAN.md      project plan and status
-NEXT_STEPS.md  what's left: Sepolia deployment, final demo, submission checklist
+NEXT_STEPS.md  running, testing, optional Sepolia deployment, submission checklist
 ```
 
 ## Documentation
@@ -48,5 +48,4 @@ NEXT_STEPS.md  what's left: Sepolia deployment, final demo, submission checklist
 - [Architecture](docs/ARCHITECTURE.md): components, data flow, contract state machine
 - [Security analysis](docs/SECURITY.md): threat model, mitigations, limitations
 - [Deployment to Sepolia](docs/DEPLOYMENT.md)
-- [Demo script](docs/DEMO.md): a 5-minute presentation run
 - [Project report](docs/REPORT.md): material for the course submission
